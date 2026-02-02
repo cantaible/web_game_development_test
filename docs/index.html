@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sky Sling Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div id="panel">
+        <h1>Sky Sling</h1>
+        <p>Drag the bird to aim, release to launch.</p>
+        <p>Knock down all targets with limited birds.</p>
+        <div class="row">
+          <button id="start-btn">Start</button>
+          <button id="restart-btn" class="ghost" disabled>Restart</button>
+        </div>
+        <p class="small">Keys: F = fullscreen, R = restart</p>
+      </div>
+    </div>
+    <canvas id="game" width="960" height="540"></canvas>
+    <script src="game.js"></script>
+  </body>
+</html>
